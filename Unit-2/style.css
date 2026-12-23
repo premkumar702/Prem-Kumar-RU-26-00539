@@ -1,0 +1,73 @@
+/* Page */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to bottom, #1f4e8c 0, #1f4e8c 220px, #eef2f8 220px);
+    background-repeat: no-repeat;
+    background-color: #eef2f8;
+    margin: 0;
+    padding: 30px 15px;
+}
+
+/* Heading and description */
+h1,
+body > p {
+    text-align: center;
+    color: white;
+}
+
+/* Form card */
+form {
+    background-color: white;
+    max-width: 420px;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+label {
+    font-weight: bold;
+    color: #333;
+}
+
+/* Input boxes */
+input:not([type="checkbox"]),
+select {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    border: 1px solid #bbb;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+input:focus,
+select:focus {
+    border-color: #1f4e8c;
+    outline: 2px solid #b8d0f0;
+}
+
+/* Buttons */
+button {
+    width: 48%;
+    padding: 12px;
+    border: 2px solid #1f4e8c;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button[type="submit"] {
+    background-color: #1f4e8c;
+    color: white;
+}
+
+button[type="reset"] {
+    background-color: white;
+    color: #1f4e8c;
+}
+
+button:hover {
+    opacity: 0.85;
+}

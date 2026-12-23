@@ -1,0 +1,18 @@
+{
+    "name": "Prem kumar",
+    "about": "Hello! I am a Computer Science student. I am interested in web development, programming and learning new technologies. My goal is to become a professional web developer.",
+    "education": [
+        "10th Standard - BUDS GARDEN SCHOOL,CBSE-2024",
+        "12th Standard - JAGARNATH MAHTO INTER SCIENCE COLLEGE,JAC-2026",
+        "Bachelor's Degree - RUNGTA INTERNATIONAL SKILLS UNIVERSITY"
+    ],
+    "skills": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Communication",
+        "Problem Solving"
+    ],
+    "email": "kumarprem4856@gmail.com",
+    "location": "Jharkhand, India"
+}

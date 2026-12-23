@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Information Card</title>
+    <style>
+        /* Page */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eef2f8;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        /* Student card: Flexbox + Box Model */
+        .card {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+            background-color: white;
+            border-top: 8px solid #1f4e8c;
+            border-radius: 12px;
+            padding: 30px;
+            margin: 20px;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+            transition: 0.3s;
+        }
+
+        /* Hover effect */
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 16px 32px rgba(0, 0, 0, 0.25);
+        }
+
+        .card img {
+            width: 130px;
+            height: 130px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 4px solid #1f4e8c;
+        }
+
+        .card h2 {
+            color: #1f4e8c;
+            margin-top: 0;
+        }
+
+        /* Mobile screen */
+        @media (max-width: 500px) {
+            .card {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <img src="C:\Users\ACER\Desktop\New folder\UNIT-3\myphoto.jpeg" alt="Photo of Prem Kumar">
+        <div>
+            <h2>Prem Kumar</h2>
+            <div id="details">
+                <p><b>Course:</b> B.Tech CSE (AIML)</p>
+                <p><b>University:</b> Rungta International Skills University</p>
+            </div>
+            <button id="btn">Hide Details</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
